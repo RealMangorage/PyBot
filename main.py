@@ -16,7 +16,7 @@ async def on_message(message):
         try:
             await message.author.send('Howdy!')
         except:
-            await message.author.send('Sorry, I tried to DM you!.')
+            await message.channel.send('Sorry, I tried to DM you!.')
     await bot.process_commands(message)
 
 webserver.keep_alive()
